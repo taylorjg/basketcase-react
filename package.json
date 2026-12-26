@@ -23,7 +23,7 @@
     "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.6.0",
     "@tanstack/react-query": "^5.108.9",
-    "axios": "^1.21.1",
+    "axios": "^1.23.0",
     "fix": "^0.0.6",
     "prop-types": "^15.8.1",
     "react": "^19.2.0",
